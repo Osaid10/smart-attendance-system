@@ -1,0 +1,1092 @@
+{
+  "IMG_6939.JPG.jpeg": [
+    {
+      "x1": 464,
+      "y1": 688,
+      "x2": 524,
+      "y2": 758,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 50.4
+    }
+  ],
+  "IMG_6941.JPG.jpeg": [
+    {
+      "x1": 379,
+      "y1": 646,
+      "x2": 410,
+      "y2": 683,
+      "studentId": "31b3885b-3e97-4acd-979a-86ddb83a27c4",
+      "studentName": "Manahil ",
+      "source": "seeded_autolabel",
+      "confidence": 48.6
+    },
+    {
+      "x1": 141,
+      "y1": 869,
+      "x2": 194,
+      "y2": 927,
+      "studentId": "fbc76726-155f-4713-b21f-ccb9a97fe074",
+      "studentName": "Muhammad Abbas",
+      "source": "seeded_autolabel",
+      "confidence": 50.5
+    },
+    {
+      "x1": 584,
+      "y1": 714,
+      "x2": 629,
+      "y2": 766,
+      "studentId": "1c6745f4-ab78-4cb9-ba9f-7cf9d2c11686",
+      "studentName": "Nouman Ahmed Dar",
+      "source": "seeded_autolabel",
+      "confidence": 55.1
+    },
+    {
+      "x1": 310,
+      "y1": 851,
+      "x2": 358,
+      "y2": 918,
+      "studentId": "18cdc6f5-e11f-4c0a-bb36-a36e11bcefd2",
+      "studentName": "Ali ",
+      "source": "seeded_autolabel",
+      "confidence": 40.3
+    },
+    {
+      "x1": 352,
+      "y1": 716,
+      "x2": 387,
+      "y2": 760,
+      "studentId": "55010eaa-096d-4a6f-9c11-530f95011e0e",
+      "studentName": "Aoun Abbas",
+      "source": "seeded_autolabel",
+      "confidence": 36.5
+    },
+    {
+      "x1": 1403,
+      "y1": 682,
+      "x2": 1445,
+      "y2": 736,
+      "studentId": "b85ae5fa-226a-449b-b5e4-f92b4c0233be",
+      "studentName": "Saba Hareem",
+      "source": "seeded_autolabel",
+      "confidence": 54.5
+    },
+    {
+      "x1": 476,
+      "y1": 727,
+      "x2": 514,
+      "y2": 771,
+      "studentId": "63e3ab30-a242-4f9d-8937-9fe1f6d02cd9",
+      "studentName": "Saad Abdullah",
+      "source": "seeded_autolabel",
+      "confidence": 47.6
+    },
+    {
+      "x1": 766,
+      "y1": 718,
+      "x2": 803,
+      "y2": 765,
+      "studentId": "99970e40-7800-4f4b-ab19-2a84e607db01",
+      "studentName": "Daniyal Shah",
+      "source": "seeded_autolabel",
+      "confidence": 33.6
+    }
+  ],
+  "IMG_6945.JPG.jpeg": [
+    {
+      "x1": 1372,
+      "y1": 566,
+      "x2": 1420,
+      "y2": 623,
+      "studentId": "63e3ab30-a242-4f9d-8937-9fe1f6d02cd9",
+      "studentName": "Saad Abdullah",
+      "source": "seeded_autolabel",
+      "confidence": 49.1
+    },
+    {
+      "x1": 1245,
+      "y1": 545,
+      "x2": 1297,
+      "y2": 610,
+      "studentId": "1c6745f4-ab78-4cb9-ba9f-7cf9d2c11686",
+      "studentName": "Nouman Ahmed Dar",
+      "source": "seeded_autolabel",
+      "confidence": 59.3
+    },
+    {
+      "x1": 548,
+      "y1": 596,
+      "x2": 585,
+      "y2": 638,
+      "studentId": "ea5557cf-0efe-43c3-8d31-f23c3c27d997",
+      "studentName": "Abdullah Randhawa",
+      "source": "seeded_autolabel",
+      "confidence": 46.0
+    }
+  ],
+  "IMG_6948.JPG.jpeg": [
+    {
+      "x1": 973,
+      "y1": 591,
+      "x2": 1015,
+      "y2": 642,
+      "studentId": "5eea73a4-f3da-46e0-8038-d42a9eabea36",
+      "studentName": "Hamza Noman",
+      "source": "seeded_autolabel",
+      "confidence": 45.1
+    },
+    {
+      "x1": 1130,
+      "y1": 540,
+      "x2": 1162,
+      "y2": 579,
+      "studentId": "dc5a5d1d-d09c-4dd0-b70f-51c5e015fe62",
+      "studentName": "Malik Fajar",
+      "source": "seeded_autolabel",
+      "confidence": 40.7
+    },
+    {
+      "x1": 990,
+      "y1": 535,
+      "x2": 1023,
+      "y2": 573,
+      "studentId": "99970e40-7800-4f4b-ab19-2a84e607db01",
+      "studentName": "Daniyal Shah",
+      "source": "seeded_autolabel",
+      "confidence": 31.1
+    },
+    {
+      "x1": 1123,
+      "y1": 585,
+      "x2": 1158,
+      "y2": 629,
+      "studentId": "85331614-8240-4a77-880f-2385a7baf2c5",
+      "studentName": "Hamid Hussain",
+      "source": "seeded_autolabel",
+      "confidence": 31.4
+    },
+    {
+      "x1": 1465,
+      "y1": 777,
+      "x2": 1519,
+      "y2": 847,
+      "studentId": "a1de93c2-2b23-4353-a37e-854752e20549",
+      "studentName": "Hafsa Syed",
+      "source": "seeded_autolabel",
+      "confidence": 52.1
+    },
+    {
+      "x1": 1097,
+      "y1": 672,
+      "x2": 1145,
+      "y2": 732,
+      "studentId": "edc5e584-3d0d-49a4-8de3-143a43aa4a59",
+      "studentName": "Mian Zain Ghaffar",
+      "source": "seeded_autolabel",
+      "confidence": 34.7
+    },
+    {
+      "x1": 827,
+      "y1": 596,
+      "x2": 867,
+      "y2": 645,
+      "studentId": "fee3dd41-864d-415d-84cc-faaaeed29d05",
+      "studentName": "Abdus Sami",
+      "source": "seeded_autolabel",
+      "confidence": 42.3
+    },
+    {
+      "x1": 1619,
+      "y1": 755,
+      "x2": 1673,
+      "y2": 819,
+      "studentId": "e5d5d071-ea94-48c3-80f0-9feec705ec96",
+      "studentName": "Dua ",
+      "source": "seeded_autolabel",
+      "confidence": 54.2
+    },
+    {
+      "x1": 646,
+      "y1": 566,
+      "x2": 690,
+      "y2": 620,
+      "studentId": "67baeb59-6777-439d-a144-a6d6c460a14e",
+      "studentName": "Ibrahim Mehmood Afridi",
+      "source": "seeded_autolabel",
+      "confidence": 60.0
+    },
+    {
+      "x1": 730,
+      "y1": 664,
+      "x2": 785,
+      "y2": 725,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 67.5
+    },
+    {
+      "x1": 434,
+      "y1": 580,
+      "x2": 488,
+      "y2": 643,
+      "studentId": "f6798e91-4cf8-497b-80b7-f986daa19f33",
+      "studentName": "Farhan ",
+      "source": "seeded_autolabel",
+      "confidence": 56.6
+    }
+  ],
+  "IMG_6991.JPG.jpeg": [
+    {
+      "x1": 1465,
+      "y1": 793,
+      "x2": 1516,
+      "y2": 847,
+      "studentId": "6b537f62-678d-4197-8786-b64c909d1757",
+      "studentName": "Mubeen Syed",
+      "source": "seeded_autolabel",
+      "confidence": 43.2
+    },
+    {
+      "x1": 1489,
+      "y1": 701,
+      "x2": 1526,
+      "y2": 743,
+      "studentId": "4c6a86d4-ae80-4cd4-8e26-37c0ec889565",
+      "studentName": "Shaheer Tahir",
+      "source": "seeded_autolabel",
+      "confidence": 34.4
+    },
+    {
+      "x1": 780,
+      "y1": 582,
+      "x2": 818,
+      "y2": 626,
+      "studentId": "d99fd212-d3bf-4c6f-bd04-e81a43bd1bc4",
+      "studentName": "Saadullah ",
+      "source": "seeded_autolabel",
+      "confidence": 34.8
+    },
+    {
+      "x1": 508,
+      "y1": 633,
+      "x2": 565,
+      "y2": 703,
+      "studentId": "c5c2f908-9fa9-441a-8733-9e15ae468aa1",
+      "studentName": "Muhammad Ali Nazir",
+      "source": "seeded_autolabel",
+      "confidence": 52.7
+    },
+    {
+      "x1": 1040,
+      "y1": 571,
+      "x2": 1068,
+      "y2": 608,
+      "studentId": "52797990-d20e-4fe7-9679-efd0d1314407",
+      "studentName": "Sarmad Khattak",
+      "source": "seeded_autolabel",
+      "confidence": 37.5
+    },
+    {
+      "x1": 956,
+      "y1": 918,
+      "x2": 1032,
+      "y2": 1017,
+      "studentId": "e670ddcd-266b-4155-9a2e-d944ba51987a",
+      "studentName": "Ibrahim Irfan",
+      "source": "seeded_autolabel",
+      "confidence": 68.9
+    },
+    {
+      "x1": 1156,
+      "y1": 581,
+      "x2": 1184,
+      "y2": 620,
+      "studentId": "a0cfcfec-09a5-4c81-9de4-b93da9bb1d8c",
+      "studentName": "Abdur Rahman Khan",
+      "source": "seeded_autolabel",
+      "confidence": 41.4
+    },
+    {
+      "x1": 720,
+      "y1": 640,
+      "x2": 768,
+      "y2": 707,
+      "studentId": "937a56a6-6c72-44e8-a721-61235fcb3d62",
+      "studentName": "Adnan Barki",
+      "source": "seeded_autolabel",
+      "confidence": 49.7
+    },
+    {
+      "x1": 723,
+      "y1": 513,
+      "x2": 757,
+      "y2": 558,
+      "studentId": "123e1423-9613-4937-a2d9-abc1eb4a0be7",
+      "studentName": "Abdul Wadood Khan",
+      "source": "seeded_autolabel",
+      "confidence": 48.6
+    },
+    {
+      "x1": 1108,
+      "y1": 613,
+      "x2": 1144,
+      "y2": 660,
+      "studentId": "72cec828-ca4b-445f-9fa4-1a4348246024",
+      "studentName": "Ahmad Waleed",
+      "source": "seeded_autolabel",
+      "confidence": 54.2
+    },
+    {
+      "x1": 1052,
+      "y1": 678,
+      "x2": 1090,
+      "y2": 726,
+      "studentId": "57e6c26d-43e0-4f9d-bc7a-acce64ee9723",
+      "studentName": "Moeeza Fatima",
+      "source": "seeded_autolabel",
+      "confidence": 33.8
+    },
+    {
+      "x1": 1233,
+      "y1": 598,
+      "x2": 1258,
+      "y2": 631,
+      "studentId": "7fc67b14-7c66-4c64-a892-07c408787573",
+      "studentName": "Alyan ",
+      "source": "seeded_autolabel",
+      "confidence": 32.4
+    },
+    {
+      "x1": 917,
+      "y1": 650,
+      "x2": 963,
+      "y2": 707,
+      "studentId": "b7549d58-5fe9-4627-adf8-6c1420c33778",
+      "studentName": "Qasim Ali",
+      "source": "seeded_autolabel",
+      "confidence": 58.6
+    },
+    {
+      "x1": 1319,
+      "y1": 792,
+      "x2": 1363,
+      "y2": 848,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 59.8
+    },
+    {
+      "x1": 1190,
+      "y1": 645,
+      "x2": 1220,
+      "y2": 683,
+      "studentId": "96008f1d-932e-4816-9483-e9b13e88e435",
+      "studentName": "Huraira ",
+      "source": "seeded_autolabel",
+      "confidence": 43.2
+    },
+    {
+      "x1": 917,
+      "y1": 608,
+      "x2": 952,
+      "y2": 650,
+      "studentId": "1d1bc378-4743-4a95-b998-d6c78ffdcd7b",
+      "studentName": "Abdullah Kashif",
+      "source": "seeded_autolabel",
+      "confidence": 31.2
+    }
+  ],
+  "IMG_6996.JPG.jpeg": [
+    {
+      "x1": 1427,
+      "y1": 844,
+      "x2": 1471,
+      "y2": 895,
+      "studentId": "e187105a-1521-45df-ac0d-161748b1f352",
+      "studentName": "Usman Khan",
+      "source": "seeded_autolabel",
+      "confidence": 30.4
+    },
+    {
+      "x1": 1497,
+      "y1": 713,
+      "x2": 1530,
+      "y2": 749,
+      "studentId": "06b45ec9-ca7b-413f-9484-78c9164af2be",
+      "studentName": "Syed Najaf Shah",
+      "source": "seeded_autolabel",
+      "confidence": 39.1
+    },
+    {
+      "x1": 64,
+      "y1": 713,
+      "x2": 108,
+      "y2": 761,
+      "studentId": "79929bd3-93f5-49d2-9dfe-484d2e001bd6",
+      "studentName": "Palwasha Binteinam",
+      "source": "seeded_autolabel",
+      "confidence": 46.7
+    },
+    {
+      "x1": 489,
+      "y1": 851,
+      "x2": 530,
+      "y2": 905,
+      "studentId": "e5d5d071-ea94-48c3-80f0-9feec705ec96",
+      "studentName": "Dua ",
+      "source": "seeded_autolabel",
+      "confidence": 43.8
+    },
+    {
+      "x1": 824,
+      "y1": 636,
+      "x2": 851,
+      "y2": 668,
+      "studentId": "4c6a86d4-ae80-4cd4-8e26-37c0ec889565",
+      "studentName": "Shaheer Tahir",
+      "source": "seeded_autolabel",
+      "confidence": 30.1
+    },
+    {
+      "x1": 1325,
+      "y1": 639,
+      "x2": 1352,
+      "y2": 671,
+      "studentId": "928a67d3-3d91-4d50-8d5d-4cfdedbdccdc",
+      "studentName": "Ali Rehman",
+      "source": "seeded_autolabel",
+      "confidence": 34.4
+    },
+    {
+      "x1": 1722,
+      "y1": 691,
+      "x2": 1758,
+      "y2": 733,
+      "studentId": "6c6deac0-5787-479e-84ac-2ea93c33d7f1",
+      "studentName": "Rohaan Islam",
+      "source": "seeded_autolabel",
+      "confidence": 37.7
+    },
+    {
+      "x1": 1398,
+      "y1": 710,
+      "x2": 1439,
+      "y2": 758,
+      "studentId": "7b41efc5-0dd2-4005-9968-f69ff4cba0d6",
+      "studentName": "Yammaan Ghouri",
+      "source": "seeded_autolabel",
+      "confidence": 61.6
+    },
+    {
+      "x1": 1178,
+      "y1": 733,
+      "x2": 1210,
+      "y2": 771,
+      "studentId": "4c3a04cf-d4e3-4154-8144-3c46605e1d97",
+      "studentName": "Muhammad Sikander Yaqub",
+      "source": "seeded_autolabel",
+      "confidence": 45.6
+    },
+    {
+      "x1": 1010,
+      "y1": 660,
+      "x2": 1035,
+      "y2": 687,
+      "studentId": "1d1bc378-4743-4a95-b998-d6c78ffdcd7b",
+      "studentName": "Abdullah Kashif",
+      "source": "seeded_autolabel",
+      "confidence": 42.0
+    },
+    {
+      "x1": 1407,
+      "y1": 631,
+      "x2": 1435,
+      "y2": 661,
+      "studentId": "f6798e91-4cf8-497b-80b7-f986daa19f33",
+      "studentName": "Farhan ",
+      "source": "seeded_autolabel",
+      "confidence": 45.8
+    },
+    {
+      "x1": 1164,
+      "y1": 581,
+      "x2": 1185,
+      "y2": 607,
+      "studentId": "1c6745f4-ab78-4cb9-ba9f-7cf9d2c11686",
+      "studentName": "Nouman Ahmed Dar",
+      "source": "seeded_autolabel",
+      "confidence": 38.9
+    },
+    {
+      "x1": 1172,
+      "y1": 643,
+      "x2": 1200,
+      "y2": 675,
+      "studentId": "ea5557cf-0efe-43c3-8d31-f23c3c27d997",
+      "studentName": "Abdullah Randhawa",
+      "source": "seeded_autolabel",
+      "confidence": 32.5
+    },
+    {
+      "x1": 984,
+      "y1": 583,
+      "x2": 1004,
+      "y2": 609,
+      "studentId": "34f88dd9-41f1-4857-a658-469ebdd04442",
+      "studentName": "Syed Haider Raza",
+      "source": "seeded_autolabel",
+      "confidence": 34.0
+    },
+    {
+      "x1": 1333,
+      "y1": 580,
+      "x2": 1354,
+      "y2": 603,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 30.1
+    },
+    {
+      "x1": 363,
+      "y1": 712,
+      "x2": 400,
+      "y2": 759,
+      "studentId": "73d171a1-266a-44cc-a75b-b718db305c7d",
+      "studentName": "Sara Bint Bilal",
+      "source": "seeded_autolabel",
+      "confidence": 44.8
+    }
+  ],
+  "IMG_7042.JPG.jpeg": [
+    {
+      "x1": 1356,
+      "y1": 830,
+      "x2": 1382,
+      "y2": 859,
+      "studentId": "ce5e8837-3f68-456f-92aa-ab17f19fd655",
+      "studentName": "Muhammad Ahmed Nadeem",
+      "source": "seeded_autolabel",
+      "confidence": 35.9
+    },
+    {
+      "x1": 381,
+      "y1": 836,
+      "x2": 412,
+      "y2": 873,
+      "studentId": "79929bd3-93f5-49d2-9dfe-484d2e001bd6",
+      "studentName": "Palwasha Binteinam",
+      "source": "seeded_autolabel",
+      "confidence": 47.0
+    },
+    {
+      "x1": 773,
+      "y1": 856,
+      "x2": 797,
+      "y2": 886,
+      "studentId": "a096a1fc-8423-4cae-84a6-fc70d599264b",
+      "studentName": "Nabiha Kashif",
+      "source": "seeded_autolabel",
+      "confidence": 37.5
+    },
+    {
+      "x1": 1281,
+      "y1": 837,
+      "x2": 1307,
+      "y2": 869,
+      "studentId": "34f88dd9-41f1-4857-a658-469ebdd04442",
+      "studentName": "Syed Haider Raza",
+      "source": "seeded_autolabel",
+      "confidence": 40.0
+    },
+    {
+      "x1": 1173,
+      "y1": 846,
+      "x2": 1202,
+      "y2": 881,
+      "studentId": "7b41efc5-0dd2-4005-9968-f69ff4cba0d6",
+      "studentName": "Yammaan Ghouri",
+      "source": "seeded_autolabel",
+      "confidence": 48.9
+    },
+    {
+      "x1": 666,
+      "y1": 844,
+      "x2": 691,
+      "y2": 873,
+      "studentId": "b85ae5fa-226a-449b-b5e4-f92b4c0233be",
+      "studentName": "Saba Hareem",
+      "source": "seeded_autolabel",
+      "confidence": 43.5
+    },
+    {
+      "x1": 496,
+      "y1": 956,
+      "x2": 534,
+      "y2": 1000,
+      "studentId": "e5d5d071-ea94-48c3-80f0-9feec705ec96",
+      "studentName": "Dua ",
+      "source": "seeded_autolabel",
+      "confidence": 39.7
+    },
+    {
+      "x1": 658,
+      "y1": 768,
+      "x2": 682,
+      "y2": 795,
+      "studentId": "73d171a1-266a-44cc-a75b-b718db305c7d",
+      "studentName": "Sara Bint Bilal",
+      "source": "seeded_autolabel",
+      "confidence": 31.2
+    },
+    {
+      "x1": 860,
+      "y1": 777,
+      "x2": 881,
+      "y2": 802,
+      "studentId": "4c6a86d4-ae80-4cd4-8e26-37c0ec889565",
+      "studentName": "Shaheer Tahir",
+      "source": "seeded_autolabel",
+      "confidence": 45.3
+    },
+    {
+      "x1": 1554,
+      "y1": 842,
+      "x2": 1583,
+      "y2": 873,
+      "studentId": "e670ddcd-266b-4155-9a2e-d944ba51987a",
+      "studentName": "Ibrahim Irfan",
+      "source": "seeded_autolabel",
+      "confidence": 38.3
+    },
+    {
+      "x1": 870,
+      "y1": 836,
+      "x2": 895,
+      "y2": 867,
+      "studentId": "7969dda8-5fe3-4191-9352-920d511bbc06",
+      "studentName": "Ali Haider",
+      "source": "seeded_autolabel",
+      "confidence": 36.4
+    },
+    {
+      "x1": 756,
+      "y1": 770,
+      "x2": 776,
+      "y2": 796,
+      "studentId": "ea5557cf-0efe-43c3-8d31-f23c3c27d997",
+      "studentName": "Abdullah Randhawa",
+      "source": "seeded_autolabel",
+      "confidence": 45.1
+    }
+  ],
+  "IMG_7574.JPG.jpeg": [
+    {
+      "x1": 1152,
+      "y1": 854,
+      "x2": 1222,
+      "y2": 946,
+      "studentId": "3863ee51-3fea-427f-a4a1-084d971616f0",
+      "studentName": "Miran ",
+      "source": "seeded_autolabel",
+      "confidence": 47.3
+    },
+    {
+      "x1": 659,
+      "y1": 643,
+      "x2": 705,
+      "y2": 696,
+      "studentId": "06b45ec9-ca7b-413f-9484-78c9164af2be",
+      "studentName": "Syed Najaf Shah",
+      "source": "seeded_autolabel",
+      "confidence": 68.9
+    },
+    {
+      "x1": 1357,
+      "y1": 862,
+      "x2": 1416,
+      "y2": 934,
+      "studentId": "e670ddcd-266b-4155-9a2e-d944ba51987a",
+      "studentName": "Ibrahim Irfan",
+      "source": "seeded_autolabel",
+      "confidence": 70.1
+    },
+    {
+      "x1": 431,
+      "y1": 628,
+      "x2": 487,
+      "y2": 699,
+      "studentId": "3ca98f4d-1d60-4717-8860-1f07a73b747f",
+      "studentName": "Izhar Ahmad",
+      "source": "seeded_autolabel",
+      "confidence": 33.2
+    },
+    {
+      "x1": 1177,
+      "y1": 598,
+      "x2": 1207,
+      "y2": 638,
+      "studentId": "18cdc6f5-e11f-4c0a-bb36-a36e11bcefd2",
+      "studentName": "Ali ",
+      "source": "seeded_autolabel",
+      "confidence": 51.7
+    },
+    {
+      "x1": 723,
+      "y1": 572,
+      "x2": 761,
+      "y2": 616,
+      "studentId": "7fc67b14-7c66-4c64-a892-07c408787573",
+      "studentName": "Alyan ",
+      "source": "seeded_autolabel",
+      "confidence": 43.9
+    },
+    {
+      "x1": 870,
+      "y1": 648,
+      "x2": 915,
+      "y2": 705,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 52.7
+    },
+    {
+      "x1": 885,
+      "y1": 523,
+      "x2": 915,
+      "y2": 557,
+      "studentId": "7b41efc5-0dd2-4005-9968-f69ff4cba0d6",
+      "studentName": "Yammaan Ghouri",
+      "source": "seeded_autolabel",
+      "confidence": 40.6
+    },
+    {
+      "x1": 979,
+      "y1": 576,
+      "x2": 1011,
+      "y2": 620,
+      "studentId": "a0cfcfec-09a5-4c81-9de4-b93da9bb1d8c",
+      "studentName": "Abdur Rahman Khan",
+      "source": "seeded_autolabel",
+      "confidence": 48.7
+    },
+    {
+      "x1": 1143,
+      "y1": 513,
+      "x2": 1165,
+      "y2": 539,
+      "studentId": "99970e40-7800-4f4b-ab19-2a84e607db01",
+      "studentName": "Daniyal Shah",
+      "source": "seeded_autolabel",
+      "confidence": 45.7
+    },
+    {
+      "x1": 776,
+      "y1": 523,
+      "x2": 805,
+      "y2": 559,
+      "studentId": "72cec828-ca4b-445f-9fa4-1a4348246024",
+      "studentName": "Ahmad Waleed",
+      "source": "seeded_autolabel",
+      "confidence": 35.4
+    },
+    {
+      "x1": 1055,
+      "y1": 543,
+      "x2": 1081,
+      "y2": 576,
+      "studentId": "4c6a86d4-ae80-4cd4-8e26-37c0ec889565",
+      "studentName": "Shaheer Tahir",
+      "source": "seeded_autolabel",
+      "confidence": 32.3
+    },
+    {
+      "x1": 319,
+      "y1": 683,
+      "x2": 344,
+      "y2": 710,
+      "studentId": "73d171a1-266a-44cc-a75b-b718db305c7d",
+      "studentName": "Sara Bint Bilal",
+      "source": "seeded_autolabel",
+      "confidence": 34.0
+    }
+  ],
+  "IMG_7647.JPG.jpeg": [
+    {
+      "x1": 1385,
+      "y1": 636,
+      "x2": 1429,
+      "y2": 687,
+      "studentId": "b7549d58-5fe9-4627-adf8-6c1420c33778",
+      "studentName": "Qasim Ali",
+      "source": "seeded_autolabel",
+      "confidence": 47.4
+    },
+    {
+      "x1": 796,
+      "y1": 713,
+      "x2": 856,
+      "y2": 786,
+      "studentId": "c68ac601-3c30-4e6e-866f-d10070384134",
+      "studentName": "Jahanzaib Khowaja",
+      "source": "seeded_autolabel",
+      "confidence": 61.4
+    },
+    {
+      "x1": 1349,
+      "y1": 559,
+      "x2": 1384,
+      "y2": 603,
+      "studentId": "ce5e8837-3f68-456f-92aa-ab17f19fd655",
+      "studentName": "Muhammad Ahmed Nadeem",
+      "source": "seeded_autolabel",
+      "confidence": 54.0
+    },
+    {
+      "x1": 1190,
+      "y1": 870,
+      "x2": 1260,
+      "y2": 966,
+      "studentId": "e670ddcd-266b-4155-9a2e-d944ba51987a",
+      "studentName": "Ibrahim Irfan",
+      "source": "seeded_autolabel",
+      "confidence": 70.2
+    },
+    {
+      "x1": 1123,
+      "y1": 520,
+      "x2": 1156,
+      "y2": 559,
+      "studentId": "4c6a86d4-ae80-4cd4-8e26-37c0ec889565",
+      "studentName": "Shaheer Tahir",
+      "source": "seeded_autolabel",
+      "confidence": 53.1
+    },
+    {
+      "x1": 904,
+      "y1": 625,
+      "x2": 950,
+      "y2": 682,
+      "studentId": "937a56a6-6c72-44e8-a721-61235fcb3d62",
+      "studentName": "Adnan Barki",
+      "source": "seeded_autolabel",
+      "confidence": 54.9
+    }
+  ],
+  "IMG_7649.JPG.jpeg": [
+    {
+      "x1": 996,
+      "y1": 596,
+      "x2": 1027,
+      "y2": 635,
+      "studentId": "a0cfcfec-09a5-4c81-9de4-b93da9bb1d8c",
+      "studentName": "Abdur Rahman Khan",
+      "source": "seeded_autolabel",
+      "confidence": 34.9
+    },
+    {
+      "x1": 813,
+      "y1": 631,
+      "x2": 850,
+      "y2": 679,
+      "studentId": "edc5e584-3d0d-49a4-8de3-143a43aa4a59",
+      "studentName": "Mian Zain Ghaffar",
+      "source": "seeded_autolabel",
+      "confidence": 35.1
+    },
+    {
+      "x1": 281,
+      "y1": 598,
+      "x2": 329,
+      "y2": 655,
+      "studentId": "c5c2f908-9fa9-441a-8733-9e15ae468aa1",
+      "studentName": "Muhammad Ali Nazir",
+      "source": "seeded_autolabel",
+      "confidence": 55.5
+    },
+    {
+      "x1": 1555,
+      "y1": 726,
+      "x2": 1590,
+      "y2": 767,
+      "studentId": "06b45ec9-ca7b-413f-9484-78c9164af2be",
+      "studentName": "Syed Najaf Shah",
+      "source": "seeded_autolabel",
+      "confidence": 56.3
+    },
+    {
+      "x1": 953,
+      "y1": 643,
+      "x2": 988,
+      "y2": 687,
+      "studentId": "d9e57274-c34f-4fa6-86b6-906a78a03e55",
+      "studentName": "Taha Nabeegh",
+      "source": "seeded_autolabel",
+      "confidence": 41.7
+    },
+    {
+      "x1": 875,
+      "y1": 589,
+      "x2": 905,
+      "y2": 628,
+      "studentId": "52797990-d20e-4fe7-9679-efd0d1314407",
+      "studentName": "Sarmad Khattak",
+      "source": "seeded_autolabel",
+      "confidence": 36.5
+    },
+    {
+      "x1": 1331,
+      "y1": 704,
+      "x2": 1369,
+      "y2": 752,
+      "studentId": "1f2f9a01-01d2-41c7-8fb8-0d6de12b4cda",
+      "studentName": "Maoud ",
+      "source": "seeded_autolabel",
+      "confidence": 50.7
+    },
+    {
+      "x1": 464,
+      "y1": 553,
+      "x2": 502,
+      "y2": 601,
+      "studentId": "5eea73a4-f3da-46e0-8038-d42a9eabea36",
+      "studentName": "Hamza Noman",
+      "source": "seeded_autolabel",
+      "confidence": 50.6
+    },
+    {
+      "x1": 492,
+      "y1": 602,
+      "x2": 535,
+      "y2": 655,
+      "studentId": "ed6b0ea3-0a3c-4ddc-be90-5c2350ec1235",
+      "studentName": "Muneeb Khan",
+      "source": "seeded_autolabel",
+      "confidence": 56.9
+    },
+    {
+      "x1": 752,
+      "y1": 587,
+      "x2": 782,
+      "y2": 625,
+      "studentId": "7fc67b14-7c66-4c64-a892-07c408787573",
+      "studentName": "Alyan ",
+      "source": "seeded_autolabel",
+      "confidence": 38.0
+    },
+    {
+      "x1": 624,
+      "y1": 566,
+      "x2": 659,
+      "y2": 610,
+      "studentId": "18cdc6f5-e11f-4c0a-bb36-a36e11bcefd2",
+      "studentName": "Ali ",
+      "source": "seeded_autolabel",
+      "confidence": 59.8
+    },
+    {
+      "x1": 1200,
+      "y1": 602,
+      "x2": 1230,
+      "y2": 636,
+      "studentId": "fbc76726-155f-4713-b21f-ccb9a97fe074",
+      "studentName": "Muhammad Abbas",
+      "source": "seeded_autolabel",
+      "confidence": 35.2
+    },
+    {
+      "x1": 719,
+      "y1": 529,
+      "x2": 750,
+      "y2": 565,
+      "studentId": "e670ddcd-266b-4155-9a2e-d944ba51987a",
+      "studentName": "Ibrahim Irfan",
+      "source": "seeded_autolabel",
+      "confidence": 44.5
+    },
+    {
+      "x1": 1065,
+      "y1": 664,
+      "x2": 1096,
+      "y2": 704,
+      "studentId": "075e24df-c697-4558-be92-0c53ff4ace45",
+      "studentName": "Faaiz Iqbal",
+      "source": "seeded_autolabel",
+      "confidence": 46.5
+    },
+    {
+      "x1": 902,
+      "y1": 684,
+      "x2": 946,
+      "y2": 741,
+      "studentId": "55010eaa-096d-4a6f-9c11-530f95011e0e",
+      "studentName": "Aoun Abbas",
+      "source": "seeded_autolabel",
+      "confidence": 47.3
+    },
+    {
+      "x1": 1651,
+      "y1": 809,
+      "x2": 1695,
+      "y2": 860,
+      "studentId": "3f68cf28-b897-4611-9014-2ece4745e37c",
+      "studentName": "Urooba Riaz",
+      "source": "seeded_autolabel",
+      "confidence": 52.1
+    },
+    {
+      "x1": 524,
+      "y1": 816,
+      "x2": 588,
+      "y2": 886,
+      "studentId": "b85ae5fa-226a-449b-b5e4-f92b4c0233be",
+      "studentName": "Saba Hareem",
+      "source": "seeded_autolabel",
+      "confidence": 50.8
+    },
+    {
+      "x1": 1760,
+      "y1": 820,
+      "x2": 1796,
+      "y2": 862,
+      "studentId": "73d171a1-266a-44cc-a75b-b718db305c7d",
+      "studentName": "Sara Bint Bilal",
+      "source": "seeded_autolabel",
+      "confidence": 63.9
+    },
+    {
+      "x1": 1393,
+      "y1": 648,
+      "x2": 1425,
+      "y2": 689,
+      "studentId": "123e1423-9613-4937-a2d9-abc1eb4a0be7",
+      "studentName": "Abdul Wadood Khan",
+      "source": "seeded_autolabel",
+      "confidence": 46.6
+    },
+    {
+      "x1": 1083,
+      "y1": 607,
+      "x2": 1111,
+      "y2": 642,
+      "studentId": "0caaa27c-727a-4687-9a45-c7a8bce974b0",
+      "studentName": "Sarim Hamid",
+      "source": "seeded_autolabel",
+      "confidence": 50.3
+    },
+    {
+      "x1": 1419,
+      "y1": 855,
+      "x2": 1448,
+      "y2": 884,
+      "studentId": "ea5557cf-0efe-43c3-8d31-f23c3c27d997",
+      "studentName": "Abdullah Randhawa",
+      "source": "seeded_autolabel",
+      "confidence": 34.6
+    }
+  ]
+}

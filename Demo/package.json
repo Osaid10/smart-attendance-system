@@ -1,0 +1,23 @@
+{
+  "name": "fyp-attendance-demo",
+  "version": "1.0.0",
+  "description": "2-minute Remotion demo video for the Smart Attendance System FYP",
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render Main out/demo.mp4 --concurrency=2",
+    "build-fast": "remotion render Main out/demo.mp4 --concurrency=4 --jpeg-quality=80"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.273",
+    "@remotion/renderer": "^4.0.273",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.273"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

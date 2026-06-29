@@ -1,0 +1,88 @@
+{
+  "fps": 30,
+  "voice": "en-US-AriaNeural",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Cover",
+      "audio": "audio/scene1.mp3",
+      "from": 0,
+      "durationInFrames": 240,
+      "seconds": 8,
+      "text": "Smart Attendance System Using Facial Image Recognition. A Final Year Project at GIK Institute.",
+      "audioBytes": 46800
+    },
+    {
+      "id": 2,
+      "title": "The Problem",
+      "audio": "audio/scene2.mp3",
+      "from": 240,
+      "durationInFrames": 300,
+      "seconds": 10,
+      "text": "Taking attendance the old way wastes ten minutes per lecture, gets students wrong, and invites proxy responses. We replaced it with a single classroom photograph.",
+      "audioBytes": 66384
+    },
+    {
+      "id": 3,
+      "title": "Solution Overview",
+      "audio": "audio/scene3.mp3",
+      "from": 540,
+      "durationInFrames": 360,
+      "seconds": 12,
+      "text": "The system has three tiers: a React dashboard for teachers, a Node and TypeScript backend with role-based access control, and a Python A I service that handles all face recognition.",
+      "audioBytes": 72576
+    },
+    {
+      "id": 4,
+      "title": "Recognition Pipeline",
+      "audio": "audio/scene4.mp3",
+      "from": 900,
+      "durationInFrames": 540,
+      "seconds": 18,
+      "text": "For each photo, MTCNN detects every face, a quality filter rejects blurry or pose-extreme crops, FaceNet computes a 512-dimensional embedding, and a custom projection head reduces it to 128 dimensions. Matching uses minimum L2 distance with adaptive per-student thresholds and a Hungarian algorithm for optimal assignment.",
+      "audioBytes": 138528
+    },
+    {
+      "id": 5,
+      "title": "Live Camera Workflow",
+      "audio": "audio/scene5.mp3",
+      "from": 1440,
+      "durationInFrames": 660,
+      "seconds": 22,
+      "text": "For live attendance, a teacher clicks Start. An IMOU I P camera streams over RTSP. Three seconds before each snapshot, the browser plays a countdown beep. A virtual flash brightens the frame. Snapshots fire every 60 seconds. Students appearing in 60 percent or more of snapshots are marked present.",
+      "audioBytes": 144000
+    },
+    {
+      "id": 6,
+      "title": "Results",
+      "audio": "audio/scene6.mp3",
+      "from": 2100,
+      "durationInFrames": 660,
+      "seconds": 22,
+      "text": "On 14 unseen classroom photos with 243 faces and 113 enrolled students, the production system reaches 94.7 percent recognition. That's up from an 86 percent baseline. Eleven of fourteen photos hit 100 percent. Median processing time is 1.76 seconds per photo on a CPU-only laptop. Zero false positives.",
+      "audioBytes": 164448
+    },
+    {
+      "id": 7,
+      "title": "Tech Stack and Future Work",
+      "audio": "audio/scene7.mp3",
+      "from": 2760,
+      "durationInFrames": 480,
+      "seconds": 16,
+      "text": "The full stack is React, Node, TypeScript, Prisma, FastAPI, and TensorFlow. Three deferred items remain: knowledge distillation to a smaller model, synthetic enrichment via StyleGAN, and masked-face support. All documented in the codebase.",
+      "audioBytes": 110016
+    },
+    {
+      "id": 8,
+      "title": "Closing",
+      "audio": "audio/scene8.mp3",
+      "from": 3240,
+      "durationInFrames": 360,
+      "seconds": 12,
+      "text": "Built by Hassaan Ahmed, Osaid Khan Afridi, Saad Khan, and Najaf. Advised by Doctor Zaiwar Ali and Doctor Arbab Abdur Rahim. GIK Institute, April 2026.",
+      "audioBytes": 84096
+    }
+  ],
+  "totalFrames": 3600,
+  "totalSeconds": 120.0
+}
