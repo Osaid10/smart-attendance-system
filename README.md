@@ -167,6 +167,35 @@ For live sessions, a background worker captures frames at a configurable rate (d
 
 ---
 
+## Recognition Accuracy
+
+**~94% recognition accuracy**, measured during live classroom testing across
+**3 class batches totalling roughly 150 students**, running against the live
+IP-camera (RTSP) feed through the full three-pass pipeline above.
+
+### How that was measured, and what it is not
+
+The figure comes from **human-verified live sessions** — attendance marked by the
+system was checked against who was actually in the room. It is a real operating
+measurement, not a laboratory benchmark, and it is quoted as approximate because
+it was recorded per session rather than from a single scripted run.
+
+The repository also ships an evaluation harness at
+`ai-service/tests/eval_recognition.py`, which reports precision / recall /
+accuracy / F1 per photo. **Read its numbers as regression detection, not as an
+independent accuracy benchmark.** The committed `ground_truth.json` was produced
+by that script's own `--seed` mode, which seeds labels from the system's current
+high-confidence matches — every entry carries `"source": "seeded_autolabel"`. It
+covers 10 photos and 107 face instances. Grading the pipeline against labels the
+pipeline itself produced is circular, so it is good for catching a regression
+between two versions and cannot establish how accurate the system actually is.
+
+Making that harness authoritative needs human-verified boxes rather than seeded
+ones. Until then, the ~94% above is the honest headline and the harness is the
+regression net underneath it.
+
+---
+
 ## Production Deployment
 
 Full step-by-step guide in [DEPLOYMENT.md](DEPLOYMENT.md), covering:
